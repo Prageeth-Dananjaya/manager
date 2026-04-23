@@ -7,4 +7,4 @@
 
 | Features                                         | Deadline   |
 | ------------------------------------------------ | ---------- |
-| Users able to add their marks or/and grades [BE] | 2026.04.21 |
+| Users able to add their marks or/and grades [BE] | 2026.04.26 |
